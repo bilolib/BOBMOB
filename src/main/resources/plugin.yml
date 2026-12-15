@@ -1,0 +1,32 @@
+name: bobmob
+version: '${project.version}'
+main: dev.bilolib.bobmob.BobMob
+api-version: '26.1'
+author: BiloliB
+softdepend: [WorldGuard, PlaceholderAPI, bobitem]
+commands:
+  bobmob:
+    description: BobMob
+  pet:
+    description: BobMob • Pets
+    permission: bobmob.pet
+permissions:
+  bobmob.admin:
+    default: op
+
+  bobmob.pet:
+    default: true
+  bobmob.spawn:
+    default: op
+  bobmob.view:
+    default: op
+  bobmob.reload:
+    default: op
+  bobmob.clear:
+    default: op
+  bobmob.pack:
+    default: op
+  bobmob.rewards:
+    default: true
+  bobmob.arena.play:
+    default: true

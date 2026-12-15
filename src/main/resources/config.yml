@@ -1,0 +1,34 @@
+schemaVersion: 2
+# Optional WorldGuard region flags (mob-spawning, mob-damage, damage-animals)
+worldguard: true
+language: tr
+# Yerel test. İnternet sunucusu için README'ye bakın.
+http: true
+bind: 127.0.0.1
+port: 8163
+url: http://127.0.0.1:8163/bobmob.zip
+
+interactionMessages: true
+mobKillMessages: true
+bossKillMessages: true
+requireResourcePack: true
+
+optimization:
+  animationTicks: 2
+  farBlocks: 0
+  aiTicks: 4
+  spawnSeconds: 1
+  petBatch: 4
+
+adaptive: true
+moneyCommand: "eco give {player} {amount}"
+
+# Global hard caps for simultaneous arena encounters and summoned mobs.
+arena-limits:
+  bosses: 16
+  adds: 96
+
+# Server-wide limits for temporary visual attacks (normal mob models are unaffected).
+visual-limits:
+  casts: 16
+  displays: 128

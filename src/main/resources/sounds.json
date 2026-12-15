@@ -1,0 +1,25 @@
+{
+  "entity.crab.step": {
+    "sounds": [
+      "bobmob:entity/crab/step1",
+      "bobmob:entity/crab/step2",
+      "bobmob:entity/crab/step3",
+      "bobmob:entity/crab/step4",
+      "bobmob:entity/crab/step5"
+    ]
+  },
+  "entity.crab.hurt": {
+    "sounds": [
+      "bobmob:entity/crab/hurt1",
+      "bobmob:entity/crab/hurt2",
+      "bobmob:entity/crab/hurt3"
+    ]
+  },
+  "entity.crab.death": {
+    "sounds": [
+      "bobmob:entity/crab/death1",
+      "bobmob:entity/crab/death2",
+      "bobmob:entity/crab/death3"
+    ]
+  }
+}

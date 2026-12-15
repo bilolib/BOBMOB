@@ -1,0 +1,25 @@
+{
+  "entity.mutant_zombie.spawn": {
+    "sounds": [
+      "bobmob:entity/mutant_zombie/roar1",
+      "bobmob:entity/mutant_zombie/roar2"
+    ]
+  },
+  "entity.mutant_zombie.attack": {
+    "sounds": [
+      "bobmob:entity/mutant_zombie/attack"
+    ]
+  },
+  "entity.mutant_zombie.hurt": {
+    "sounds": [
+      "bobmob:entity/mutant_zombie/hurt1",
+      "bobmob:entity/mutant_zombie/hurt2"
+    ]
+  },
+  "entity.mutant_zombie.death": {
+    "sounds": [
+      "bobmob:entity/mutant_zombie/roarslow1",
+      "bobmob:entity/mutant_zombie/roarslow2"
+    ]
+  }
+}
